@@ -8,4 +8,3 @@ Each file contains tabulated spectral data with the following columns:
 
 1. Velocity in km/s
 2. Main beam temperature in mJy/beam
-3. Line Fit(s)
